@@ -1,0 +1,8 @@
+// Final state of n fresh transitions. Arithmetic wraps modulo 2^64.
+var x = seed;
+repeat n {
+    let edge = 0;
+    resolve edge = x * 1664525 + 1013904223;
+    set x = observe(edge);
+}
+print x;

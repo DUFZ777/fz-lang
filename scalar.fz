@@ -1,0 +1,20 @@
+// Same words and same final count as batch.fz. Check each lane separately.
+use bits;
+use checked;
+let jobs = bank(checked.mul(n,64));
+var word = seed;
+repeat 2 {
+    var k = 0n;
+    repeat n {
+        set word = word * 1664525 + 1013904223;
+        var lane = 0n;
+        repeat 64 {
+            if bits.at(word,lane) {
+                let fresh = mark(jobs,k*64+lane);
+            }
+            set lane = lane+1;
+        }
+        set k = k + 1;
+    }
+}
+print count(jobs);

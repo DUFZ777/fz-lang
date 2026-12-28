@@ -1,0 +1,7 @@
+// A numerical zero is a valid result. Only the first arrival fires.
+let result = 0;
+for value in input {
+    let accepted = try_resolve(result, value);
+    print accepted;
+}
+if state(result) == 1 { print observe(result); }

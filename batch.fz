@@ -1,0 +1,14 @@
+// Each input word represents one block of 64 possible completion events.
+// Two rounds, partially overlapping requests, each lane counted once.
+use checked;
+let jobs = bank(checked.mul(n,64));
+var word = seed;
+repeat 2 {
+    var k = 0n;
+    repeat n {
+        set word = word * 1664525 + 1013904223;
+        let fresh = mark64(jobs,k,word);
+        set k = k + 1;
+    }
+}
+print count(jobs);

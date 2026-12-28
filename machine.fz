@@ -1,0 +1,6 @@
+// Construct an eight-state machine. The reachable cycle is 0 -> 3 -> 5 -> 0.
+use fsm;
+let t = fsm.put(fsm.put(0n, 0n, 3), 3, 5);
+var s = seed & 7;
+repeat n { set s = fsm.step(t, s); }
+print s;

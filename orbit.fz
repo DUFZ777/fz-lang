@@ -1,0 +1,9 @@
+// The specific three-bit map from FZ Theory 2.4, section 4.2.
+use fz24;
+var s = seed & 7;
+repeat n {
+    let edge = 0;
+    resolve edge = fz24.step(s);
+    set s = observe(edge);
+}
+print s;

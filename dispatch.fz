@@ -1,0 +1,11 @@
+// Choose the first free lane and split n work items among four workers.
+use schedule;
+use shard;
+let worker = schedule.first(15,seed);
+if worker < 4 {
+    print worker;
+    print shard.start(n,4,worker);
+    print shard.size(n,4,worker);
+} else {
+    print 64;
+}

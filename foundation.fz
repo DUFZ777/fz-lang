@@ -1,0 +1,13 @@
+// 0 creates fresh potential; 0n is ordinary numerical zero.
+let a = 0;
+let alias = a;
+print state(a);
+resolve alias = 0n;
+print observe(a);
+print state(a);
+let b = 0;
+let c = 0;
+let one = fuse(b, c);
+print one;
+print state(b);
+print state(c);

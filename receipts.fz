@@ -1,0 +1,8 @@
+// Example: print the number of unique receipts and the missing count.
+// Input IDs are decimal integers in [0,n). Reject out-of-range data.
+let jobs = bank(n);
+for id in input {
+    let change = mark(jobs, id);
+}
+print count(jobs);
+print capacity(jobs) - count(jobs);

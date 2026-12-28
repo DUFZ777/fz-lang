@@ -1,0 +1,9 @@
+// Up to 64 lanes per word. Only newly accepted events count.
+use bits;
+let jobs = bank(64);
+var total = 0n;
+for word in input {
+    let fresh = mark64(jobs, 0n, word);
+    set total = total + bits.pop(fresh);
+}
+print total;

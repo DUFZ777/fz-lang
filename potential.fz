@@ -1,0 +1,16 @@
+var x = seed;
+repeat n {
+    let a = 0;
+    let alias = a;
+    let b = 0;
+    let c = 0;
+    if (x & 9223372036854775808) {
+        let v = fuse(a, b);
+        resolve c = x ^ v;
+    } else {
+        resolve alias = x + 7;
+        resolve c = observe(a);
+    }
+    set x = (observe(c) ^ x) + (x * 6364136223846793005 + 1442695040888963407) + state(b);
+}
+print x;
